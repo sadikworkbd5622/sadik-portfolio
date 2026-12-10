@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'motion/react';
+import { ArrowLeft, ArrowRight, Eye, EyeOff, Lock, LoaderCircle, ShieldCheck, TriangleAlert } from 'lucide-react';
 
 export default function LoginForm() {
   const [info, setInfo] = useState(null);
@@ -48,7 +49,7 @@ export default function LoginForm() {
   };
 
   const input =
-    'w-full rounded-lg border border-line bg-bg px-3.5 py-2.5 text-[15px] text-fg outline-none transition-colors placeholder:text-muted/60 focus:border-fg';
+    'w-full rounded-lg border border-line bg-bg px-3.5 py-2.5 text-[15px] text-fg outline-none transition-[border-color,box-shadow] placeholder:text-muted/60 focus:border-fg/40 focus:ring-4 focus:ring-accent/10';
 
   return (
     <main className="grid min-h-screen bg-bg md:grid-cols-2">
@@ -77,16 +78,19 @@ export default function LoginForm() {
           transition={{ duration: 0.4 }}
           className="w-full max-w-sm"
         >
-          <div className="flex items-baseline gap-1.5">
-            <span className="serif text-4xl">Studio</span>
-            <span className="h-2 w-2 rounded-full bg-accent" />
-          </div>
-          <p className="mt-2 text-sm text-muted">Sign in to manage your portfolio.</p>
+          <span className="grid h-11 w-11 place-items-center rounded-xl bg-fg text-bg shadow-sm">
+            <Lock size={20} />
+          </span>
+          <h1 className="mt-6 text-2xl font-semibold tracking-[-0.02em]">Welcome back</h1>
+          <p className="mt-1.5 text-sm text-muted">Sign in to Studio to manage your portfolio.</p>
 
           {info && !info.configured && (
-            <div className="mt-6 rounded-lg border border-accent/40 bg-accent/5 p-4 text-sm leading-relaxed text-soft">
-              The admin isn&apos;t set up yet. Run <code className="font-mono text-xs">npm run studio:setup</code> and add the
-              values it prints to your environment variables.
+            <div className="mt-6 flex gap-3 rounded-xl border border-gold/40 bg-gold/5 p-4 text-sm leading-relaxed text-soft">
+              <TriangleAlert size={18} className="mt-0.5 shrink-0 text-gold" />
+              <p>
+                The admin isn&apos;t set up yet. Run <code className="font-mono text-xs">npm run studio:setup</code> and add the
+                values it prints to your environment variables, then redeploy.
+              </p>
             </div>
           )}
 
@@ -105,9 +109,10 @@ export default function LoginForm() {
               <button
                 type="button"
                 onClick={() => setShow((s) => !s)}
-                className="absolute inset-y-0 right-2 my-auto h-7 rounded px-2 text-xs text-muted hover:text-fg"
+                aria-label={show ? 'Hide password' : 'Show password'}
+                className="absolute inset-y-0 right-2 my-auto grid h-8 w-8 place-items-center rounded-md text-muted hover:bg-raised hover:text-fg"
               >
-                {show ? 'Hide' : 'Show'}
+                {show ? <EyeOff size={16} /> : <Eye size={16} />}
               </button>
             </div>
           </label>
@@ -130,7 +135,8 @@ export default function LoginForm() {
           )}
 
           {error && (
-            <p role="alert" className="mt-4 text-sm text-accent">
+            <p role="alert" className="mt-4 flex items-start gap-2 rounded-lg bg-gold/10 px-3 py-2.5 text-sm text-fg">
+              <TriangleAlert size={16} className="mt-0.5 shrink-0 text-gold" />
               {error}
             </p>
           )}
@@ -138,13 +144,25 @@ export default function LoginForm() {
           <button
             type="submit"
             disabled={busy || (info && !info.configured)}
-            className="mt-6 flex h-11 w-full items-center justify-center rounded-lg bg-fg text-sm font-medium text-bg transition-colors hover:bg-accent hover:text-accent-ink disabled:opacity-50"
+            className="group mt-6 flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-fg text-sm font-medium text-bg shadow-sm transition-all hover:bg-accent hover:text-accent-ink active:scale-[0.99] disabled:pointer-events-none disabled:opacity-50"
           >
-            {busy ? 'Checking…' : 'Sign in'}
+            {busy ? (
+              <>
+                <LoaderCircle size={16} className="animate-spin" /> Checking…
+              </>
+            ) : (
+              <>
+                Sign in <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />
+              </>
+            )}
           </button>
 
-          <a href="/" className="mt-8 block text-center text-xs text-muted hover:text-fg">
-            ← Back to the site
+          <p className="mt-6 flex items-center justify-center gap-1.5 text-xs text-muted">
+            <ShieldCheck size={14} /> Encrypted, time-limited session
+          </p>
+
+          <a href="/" className="mt-6 flex items-center justify-center gap-1.5 text-xs text-muted hover:text-fg">
+            <ArrowLeft size={13} /> Back to the site
           </a>
         </motion.form>
       </section>

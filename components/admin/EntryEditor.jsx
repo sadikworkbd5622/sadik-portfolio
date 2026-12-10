@@ -3,7 +3,9 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { api, savedMessage } from './api';
-import { Button, Card, PageHead } from './AdminShell';
+import { ChevronLeft, ExternalLink } from 'lucide-react';
+import { Button, Card, PageHead, buttonCls } from './AdminShell';
+import { StatusPill } from './EntryList';
 import { CONFIG } from './collections';
 import { ImageField, Select, Tags, Text, TextArea, Toggle } from './fields';
 import MarkdownEditor from './MarkdownEditor';
@@ -80,33 +82,40 @@ export default function EntryEditor({ collection, slug: initialSlug }) {
 
   if (error) {
     return (
-      <div className="mx-auto max-w-5xl px-5 py-10 md:px-8">
+      <div className="mx-auto max-w-6xl px-5 py-10 md:px-8">
         <p className="text-accent">{error}</p>
         <Link href={`/admin/${collection}`} className="mt-4 inline-block text-sm underline">Back</Link>
       </div>
     );
   }
-  if (!data) return <div className="mx-auto max-w-5xl px-5 py-10 text-sm text-muted md:px-8">Loading…</div>;
+  if (!data) return <div className="mx-auto max-w-6xl px-5 py-10 text-sm text-muted md:px-8">Loading…</div>;
 
   const isDraft = data.status === 'draft';
 
   return (
     <>
       <PageHead
+        eyebrow={
+          <Link href={`/admin/${collection}`} className="inline-flex items-center gap-1 hover:text-fg">
+            <ChevronLeft size={14} /> {cfg.title}
+          </Link>
+        }
         title={isNew ? `New ${cfg.singular}` : data.title || 'Untitled'}
         desc={
           <span className="flex items-center gap-2">
-            <Link href={`/admin/${collection}`} className="hover:text-fg">← {cfg.title}</Link>
-            <span>·</span>
-            <span className={isDraft ? '' : 'text-accent'}>{isDraft ? 'Draft' : 'Published'}</span>
-            {dirty && <span>· Unsaved changes</span>}
+            <StatusPill draft={isDraft} />
+            {dirty && (
+              <span className="inline-flex items-center gap-1.5 text-xs text-gold">
+                <span className="h-1.5 w-1.5 rounded-full bg-gold" /> Unsaved changes
+              </span>
+            )}
           </span>
         }
         actions={
           <>
             {!isNew && !isDraft && (
-              <a href={`${cfg.publicPath}/${initialSlug}`} target="_blank" rel="noreferrer" className="hidden text-sm text-soft hover:text-fg sm:inline">
-                View ↗
+              <a href={`${cfg.publicPath}/${initialSlug}`} target="_blank" rel="noreferrer" className={buttonCls('danger', 'hidden sm:inline-flex')}>
+                <ExternalLink size={15} /> View
               </a>
             )}
             {isDraft ? (
@@ -124,7 +133,7 @@ export default function EntryEditor({ collection, slug: initialSlug }) {
         }
       />
 
-      <div className="mx-auto grid max-w-5xl gap-6 px-5 py-8 md:px-8 lg:grid-cols-[1fr_300px]">
+      <div className="mx-auto grid max-w-6xl gap-6 px-5 py-8 md:px-8 lg:grid-cols-[1fr_300px]">
         <div className="min-w-0 space-y-6">
           <input
             value={data.title}

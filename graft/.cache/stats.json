@@ -1,15 +1,15 @@
 {
-  "nodeCount": 430,
-  "edgeCount": 1030,
+  "nodeCount": 440,
+  "edgeCount": 1062,
   "languages": [
     "javascript",
     "jsx"
   ],
-  "totalCount": 430,
+  "totalCount": 440,
   "readyCount": 0,
   "staleCount": 0,
   "dirty": false,
   "syncing": false,
-  "syncedAt": "2026-12-02T18:12:20.834Z",
-  "lastFile": "page.jsx"
+  "syncedAt": "2026-12-10T16:05:29.361Z",
+  "lastFile": "LoginForm.jsx"
 }

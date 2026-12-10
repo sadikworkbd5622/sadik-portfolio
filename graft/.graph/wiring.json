@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": 1,
-    "nodeCount": 430,
-    "edgeCount": 1030,
+    "nodeCount": 440,
+    "edgeCount": 1062,
     "languages": [
       "javascript",
       "jsx"
@@ -1373,12 +1373,12 @@
       "name": "AdminShell.jsx",
       "kind": "file",
       "path": "components/admin/AdminShell.jsx",
-      "span": "L1-L133",
+      "span": "L1-L259",
       "signature": null,
       "exported": true,
       "origin": "ast",
-      "body_hash": "04a6bc8a7db93bbb30db3afebd169a405225bea2a944ce93568e37405d9fb764",
-      "chars": 5208,
+      "body_hash": "5057a0f4ebb758fc2df2569b9bff9bbd18bb2d67fd56c8fd08d8764f141a2012",
+      "chars": 10517,
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -1388,11 +1388,11 @@
       "name": "AdminShell",
       "kind": "function",
       "path": "components/admin/AdminShell.jsx",
-      "span": "L18-L87",
+      "span": "L32-L152",
       "signature": "function AdminShell({ children })",
       "exported": true,
       "origin": "ast",
-      "body_hash": "4ef43878df390eaf52eb38580a711e3d926450185bd6801fa2bec09b80da4472",
+      "body_hash": "6944458638b72fb38546d89b51ad0db1a976ae0e240c831bfaf575927d35d807",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -1402,7 +1402,7 @@
       "name": "active",
       "kind": "function",
       "path": "components/admin/AdminShell.jsx",
-      "span": "L34-L34",
+      "span": "L54-L54",
       "signature": "active = (href)",
       "exported": true,
       "origin": "ast",
@@ -1416,7 +1416,7 @@
       "name": "logout",
       "kind": "function",
       "path": "components/admin/AdminShell.jsx",
-      "span": "L29-L32",
+      "span": "L49-L52",
       "signature": "logout = async ()",
       "exported": true,
       "origin": "ast",
@@ -1426,15 +1426,57 @@
       "crux": null
     },
     {
+      "id": "components/admin/AdminShell.jsx#AdminShell.onKey",
+      "name": "onKey",
+      "kind": "function",
+      "path": "components/admin/AdminShell.jsx",
+      "span": "L44-L44",
+      "signature": "onKey = (e)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "68ff22e70e81b3380cb745678d05165e085d5cf298649659c718a2e1e92c625a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "components/admin/AdminShell.jsx#Brand",
+      "name": "Brand",
+      "kind": "function",
+      "path": "components/admin/AdminShell.jsx",
+      "span": "L154-L166",
+      "signature": "function Brand()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "a5cad6d9276be0641d73649c5dc75266643c352eb8f4d55538f9a7c6dbc20b10",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
       "id": "components/admin/AdminShell.jsx#Button",
       "name": "Button",
       "kind": "function",
       "path": "components/admin/AdminShell.jsx",
-      "span": "L103-L118",
-      "signature": "function Button({ children, variant = 'primary', className = '', ...rest })",
+      "span": "L212-L219",
+      "signature": "function Button({ children, variant = 'primary', icon: Icon, className = '', ...rest })",
       "exported": true,
       "origin": "ast",
-      "body_hash": "defb7de6b15a8302745a1b16f7ef16744f42cafbc9269ff0697d82308a8adec8",
+      "body_hash": "bda7036c16688b19a03362b358b9abca0f264a402c6c96abb7249fe9f1906896",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "components/admin/AdminShell.jsx#buttonCls",
+      "name": "buttonCls",
+      "kind": "function",
+      "path": "components/admin/AdminShell.jsx",
+      "span": "L209-L210",
+      "signature": "buttonCls = (variant = 'primary', className = '')",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ec328a4627b2e533837fadfcb40fb0f8356603e226a383784ca99c221f2b09a9",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -1444,11 +1486,25 @@
       "name": "Card",
       "kind": "function",
       "path": "components/admin/AdminShell.jsx",
-      "span": "L120-L132",
-      "signature": "function Card({ title, desc, children })",
+      "span": "L221-L243",
+      "signature": "function Card({ title, desc, icon: Icon, actions, children, flush })",
       "exported": true,
       "origin": "ast",
-      "body_hash": "3d9c790f2a5c1bf0807098110e754f273a3fe0486dac9c87889bdab08315d3ec",
+      "body_hash": "5b41bd943d1ef0424ca68cd55b4ae58f5c44fe98d08bce93b6cd738e4157039d",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "components/admin/AdminShell.jsx#EmptyState",
+      "name": "EmptyState",
+      "kind": "function",
+      "path": "components/admin/AdminShell.jsx",
+      "span": "L245-L258",
+      "signature": "function EmptyState({ icon: Icon, title, desc, action })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "619d0470b37a610788e5fd71b1d30c259d06c6ca67040d1e7559dd6c40d13977",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -1458,11 +1514,25 @@
       "name": "PageHead",
       "kind": "function",
       "path": "components/admin/AdminShell.jsx",
-      "span": "L89-L101",
-      "signature": "function PageHead({ title, desc, actions })",
+      "span": "L188-L201",
+      "signature": "function PageHead({ title, desc, actions, eyebrow })",
       "exported": true,
       "origin": "ast",
-      "body_hash": "12d5f2e0e5ae79cd99452918cd107b31218ed234513b10a774b7b8ede7d7b296",
+      "body_hash": "f74ec6d3a5735007fffd06f7b739123686d732942ff7264402900688b157775d",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "components/admin/AdminShell.jsx#StatusBadge",
+      "name": "StatusBadge",
+      "kind": "function",
+      "path": "components/admin/AdminShell.jsx",
+      "span": "L168-L186",
+      "signature": "function StatusBadge({ status })",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "d46d8add7d41f5586dcb43295b1f36158741be418b7c52932b4766fb2481b5f9",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -1572,12 +1642,12 @@
       "name": "EntryEditor.jsx",
       "kind": "file",
       "path": "components/admin/EntryEditor.jsx",
-      "span": "L1-L212",
+      "span": "L1-L221",
       "signature": null,
       "exported": true,
       "origin": "ast",
-      "body_hash": "d6fd7e62a04d16b7405259f3c1ed44e9d2c7c2f8d600580e9dd7910a5550e49d",
-      "chars": 8940,
+      "body_hash": "07eb6c5329d9595705150c2911976819d58f26b6ac84277b50a4d7b9bb095d24",
+      "chars": 9270,
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -1587,11 +1657,11 @@
       "name": "EntryEditor",
       "kind": "function",
       "path": "components/admin/EntryEditor.jsx",
-      "span": "L16-L211",
+      "span": "L18-L220",
       "signature": "function EntryEditor({ collection, slug: initialSlug })",
       "exported": true,
       "origin": "ast",
-      "body_hash": "baf537ea256dd3f9b3b78ce02619752d6788c0a0a7bb456897c8da795f80d1f3",
+      "body_hash": "333d6772b230471b4641573416c902d039f5668c15667b1de031682f4b0889ff",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -1601,7 +1671,7 @@
       "name": "remove",
       "kind": "function",
       "path": "components/admin/EntryEditor.jsx",
-      "span": "L67-L77",
+      "span": "L69-L79",
       "signature": "remove = async ()",
       "exported": true,
       "origin": "ast",
@@ -1615,7 +1685,7 @@
       "name": "save",
       "kind": "function",
       "path": "components/admin/EntryEditor.jsx",
-      "span": "L46-L65",
+      "span": "L48-L67",
       "signature": "save = async (statusOverride)",
       "exported": true,
       "origin": "ast",
@@ -1629,7 +1699,7 @@
       "name": "set",
       "kind": "function",
       "path": "components/admin/EntryEditor.jsx",
-      "span": "L40-L44",
+      "span": "L42-L46",
       "signature": "set = (patch)",
       "exported": true,
       "origin": "ast",
@@ -1643,7 +1713,7 @@
       "name": "slugify",
       "kind": "function",
       "path": "components/admin/EntryEditor.jsx",
-      "span": "L13-L14",
+      "span": "L15-L16",
       "signature": "slugify = (s = '')",
       "exported": false,
       "origin": "ast",
@@ -1657,12 +1727,12 @@
       "name": "EntryList.jsx",
       "kind": "file",
       "path": "components/admin/EntryList.jsx",
-      "span": "L1-L148",
+      "span": "L1-L238",
       "signature": null,
       "exported": true,
       "origin": "ast",
-      "body_hash": "930dce7015c2eb28a0dcb2f78f0ce9f8c4ae89b5f72c8bd583cdb9d3f42df70d",
-      "chars": 6618,
+      "body_hash": "8b448639bbaa97bfc8a77d7a4d94ab3708500679fb77f388d6d6f4a599127d72",
+      "chars": 11031,
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -1672,11 +1742,11 @@
       "name": "EntryList",
       "kind": "function",
       "path": "components/admin/EntryList.jsx",
-      "span": "L10-L134",
+      "span": "L11-L211",
       "signature": "function EntryList({ collection })",
       "exported": true,
       "origin": "ast",
-      "body_hash": "cad586c51216a829f4b3edb0831eda2e073c1e8f3d892d7267b14461cff035f7",
+      "body_hash": "14a977b7acdbda81312c3c9dfcd05f219b2d2bc86b94222a80689f55b3e1f436",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -1686,7 +1756,7 @@
       "name": "move",
       "kind": "function",
       "path": "components/admin/EntryList.jsx",
-      "span": "L25-L31",
+      "span": "L39-L45",
       "signature": "move = (i, d)",
       "exported": true,
       "origin": "ast",
@@ -1696,11 +1766,25 @@
       "crux": null
     },
     {
+      "id": "components/admin/EntryList.jsx#EntryList.onKey",
+      "name": "onKey",
+      "kind": "function",
+      "path": "components/admin/EntryList.jsx",
+      "span": "L26-L31",
+      "signature": "onKey = (e)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ceae90393fb5c39393d724f060a43d081d23745b7d77df28225aa5a586be45e6",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
       "id": "components/admin/EntryList.jsx#EntryList.saveOrder",
       "name": "saveOrder",
       "kind": "function",
       "path": "components/admin/EntryList.jsx",
-      "span": "L32-L44",
+      "span": "L46-L58",
       "signature": "saveOrder = async ()",
       "exported": true,
       "origin": "ast",
@@ -1714,7 +1798,7 @@
       "name": "sorted",
       "kind": "function",
       "path": "components/admin/EntryList.jsx",
-      "span": "L22-L22",
+      "span": "L36-L36",
       "signature": "sorted = (list)",
       "exported": true,
       "origin": "ast",
@@ -1728,11 +1812,25 @@
       "name": "ListSkeleton",
       "kind": "function",
       "path": "components/admin/EntryList.jsx",
-      "span": "L136-L147",
+      "span": "L222-L237",
       "signature": "function ListSkeleton()",
       "exported": false,
       "origin": "ast",
-      "body_hash": "9f2d861ff401b6c9b7aa37e8b4c2079efaa7fc9c0bd10aa67b37439e536e3777",
+      "body_hash": "11ffd496d121044e009898251b0fa2680aaec5177ad28599d877892db1d74ca3",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "components/admin/EntryList.jsx#StatusPill",
+      "name": "StatusPill",
+      "kind": "function",
+      "path": "components/admin/EntryList.jsx",
+      "span": "L213-L220",
+      "signature": "function StatusPill({ draft })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "229b09ce3b98387df26b390e12ec090c8a06fff2acbe09acaa15440fb1659a21",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -1746,8 +1844,8 @@
       "signature": null,
       "exported": true,
       "origin": "ast",
-      "body_hash": "568f5ce75a6ac10e66df3d67e761b93c89d3f37aa448e7609aacaf769763b94c",
-      "chars": 10039,
+      "body_hash": "04da29df6244be89de8be453ab4e9b56108497917a4597e51284ae00da5fedc3",
+      "chars": 10114,
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -1971,7 +2069,7 @@
       "signature": null,
       "exported": true,
       "origin": "ast",
-      "body_hash": "674fce26f3229ced2b6c23b494170f97940b36df062cfa79e0a72084610de039",
+      "body_hash": "f17204b424e98cfe98e2316f5434c75c13557c4e293ddcd70d7594c1b7f92149",
       "chars": 8905,
       "summary_state": "pending",
       "summary": null,
@@ -1986,7 +2084,7 @@
       "signature": "function LayoutEditor()",
       "exported": true,
       "origin": "ast",
-      "body_hash": "a28669baefe39a8b54ef15d1c9ce7615e6a813efafb758d073601d5f1efd7229",
+      "body_hash": "7facfc61e38a7abe5cb79c7c00861a7c43cd2e877529a702905c2e9815fe9586",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2066,12 +2164,12 @@
       "name": "LoginForm.jsx",
       "kind": "file",
       "path": "components/admin/LoginForm.jsx",
-      "span": "L1-L154",
+      "span": "L1-L172",
       "signature": null,
       "exported": true,
       "origin": "ast",
-      "body_hash": "88381f7e09f2a15c13949ea44c07d125f1845d91720447fccb787d2f48bf6919",
-      "chars": 5810,
+      "body_hash": "0438570f838c4a7759a5fbd1293b3e0b1462b1c95ce80035ab8b2b418f729ebe",
+      "chars": 6998,
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2081,11 +2179,11 @@
       "name": "LoginForm",
       "kind": "function",
       "path": "components/admin/LoginForm.jsx",
-      "span": "L5-L153",
+      "span": "L6-L171",
       "signature": "function LoginForm()",
       "exported": true,
       "origin": "ast",
-      "body_hash": "c4a41e2fcc798b0fc7aa6b31637244d87f9f792af1e14cdcedfc5b322d263377",
+      "body_hash": "eb2b3d6478e4b9275919b748f3aa4ccac0788c141fde36f773d4a8caab8ba172",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2095,7 +2193,7 @@
       "name": "submit",
       "kind": "function",
       "path": "components/admin/LoginForm.jsx",
-      "span": "L23-L48",
+      "span": "L24-L49",
       "signature": "submit = async (e)",
       "exported": true,
       "origin": "ast",
@@ -2180,12 +2278,26 @@
       "name": "MediaLibrary.jsx",
       "kind": "file",
       "path": "components/admin/MediaLibrary.jsx",
-      "span": "L1-L78",
+      "span": "L1-L158",
       "signature": null,
       "exported": true,
       "origin": "ast",
-      "body_hash": "b58ad60123234f850cdf48b0983b7129f0807ab77fd4bad524ea22147c710278",
-      "chars": 3244,
+      "body_hash": "93f4f01289e67a28ced764d9e3d662c16cd8456875fe11be8545aef548f63969",
+      "chars": 7711,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "components/admin/MediaLibrary.jsx#IconBtn",
+      "name": "IconBtn",
+      "kind": "function",
+      "path": "components/admin/MediaLibrary.jsx",
+      "span": "L150-L157",
+      "signature": "function IconBtn({ label, onClick, href, danger, children })",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "b8fe21b239b82d06839b5d2286b0f01fcd3f2d9938fd399f9a3475c42e200f8c",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2195,11 +2307,11 @@
       "name": "MediaLibrary",
       "kind": "function",
       "path": "components/admin/MediaLibrary.jsx",
-      "span": "L7-L77",
+      "span": "L8-L148",
       "signature": "function MediaLibrary()",
       "exported": true,
       "origin": "ast",
-      "body_hash": "5c11ff4be10e7c0678b3d554c111906a2ae775326769c8717cd7eaa1f05eb4ea",
+      "body_hash": "563bd0b1152f456b299fc88037f43b65e0b872836b6bf6a9ee92ccfb4fe72f6c",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2209,11 +2321,11 @@
       "name": "add",
       "kind": "function",
       "path": "components/admin/MediaLibrary.jsx",
-      "span": "L17-L28",
+      "span": "L20-L33",
       "signature": "add = async (files)",
       "exported": true,
       "origin": "ast",
-      "body_hash": "db8b52230976c70eba90abf5f4e9e5a8ae6048193bb3286aeb22aa61bcc2fd3b",
+      "body_hash": "698c7a1476019c3332e1a760a5e4ea5d8dc8019028b2da666adbc0b221c7919e",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2223,11 +2335,11 @@
       "name": "copy",
       "kind": "function",
       "path": "components/admin/MediaLibrary.jsx",
-      "span": "L29-L36",
+      "span": "L34-L41",
       "signature": "copy = async (url)",
       "exported": true,
       "origin": "ast",
-      "body_hash": "585b9642c8d2a7871a8da49ec1b00138629a04a605dcae93f73ea5c90bad06f2",
+      "body_hash": "70c3cb322c0280fe2b72a1ecea088e25c31029b52addc47b4f82abe779891c91",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2237,7 +2349,7 @@
       "name": "load",
       "kind": "function",
       "path": "components/admin/MediaLibrary.jsx",
-      "span": "L13-L13",
+      "span": "L16-L16",
       "signature": "load = ()",
       "exported": true,
       "origin": "ast",
@@ -2251,11 +2363,11 @@
       "name": "remove",
       "kind": "function",
       "path": "components/admin/MediaLibrary.jsx",
-      "span": "L37-L46",
+      "span": "L42-L51",
       "signature": "remove = async (url)",
       "exported": true,
       "origin": "ast",
-      "body_hash": "970a85e758828cc8bdb60c4d9fdf5549023327fdc99bd040a890618aa5980915",
+      "body_hash": "8b58d460d4427862aad5fd4b4dcbdcab8d9c42bbe2e9cd013eec602f7c1c91c9",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2265,12 +2377,12 @@
       "name": "Overview.jsx",
       "kind": "file",
       "path": "components/admin/Overview.jsx",
-      "span": "L1-L167",
+      "span": "L1-L242",
       "signature": null,
       "exported": true,
       "origin": "ast",
-      "body_hash": "e87b5fe6d27196433e008a7fc278a2512e79c029c13376c9520bf1308cfd7e1f",
-      "chars": 7936,
+      "body_hash": "f7cc5cca79ddb0e953939cf2dd9ce2e6ba95a23547685f421794f7403f711da2",
+      "chars": 12215,
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2280,11 +2392,11 @@
       "name": "Action",
       "kind": "function",
       "path": "components/admin/Overview.jsx",
-      "span": "L156-L166",
-      "signature": "function Action({ href, title, desc })",
+      "span": "L218-L231",
+      "signature": "function Action({ icon: Icon, href, title, desc })",
       "exported": false,
       "origin": "ast",
-      "body_hash": "95e4ea42142a5eae93a88b9f24c6a55814a9be50d832b8c885bce4f771a3fdb8",
+      "body_hash": "4f6e26782c94e30813856696d6eaf72c1486422a2dd597dc5da9ab7f426eceb0",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2294,7 +2406,7 @@
       "name": "greeting",
       "kind": "function",
       "path": "components/admin/Overview.jsx",
-      "span": "L7-L13",
+      "span": "L11-L17",
       "signature": "function greeting()",
       "exported": false,
       "origin": "ast",
@@ -2308,11 +2420,11 @@
       "name": "Overview",
       "kind": "function",
       "path": "components/admin/Overview.jsx",
-      "span": "L24-L137",
+      "span": "L30-L189",
       "signature": "function Overview()",
       "exported": true,
       "origin": "ast",
-      "body_hash": "e2fc328296bf714de9ac0f0df3bb885559fa57d788869a7fdf68d6a809a7e8b9",
+      "body_hash": "b8acf2bd6bfc7cfc9bb39c58603cd3db29418d35e3556bbb61765ea6b677d727",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2322,11 +2434,11 @@
       "name": "count",
       "kind": "function",
       "path": "components/admin/Overview.jsx",
-      "span": "L39-L39",
+      "span": "L47-L47",
       "signature": "count = (list, st)",
       "exported": true,
       "origin": "ast",
-      "body_hash": "eb036b08de6ea7c2ea45a5d8af550dff74b5d60afaceac85eea1957da2b0f884",
+      "body_hash": "5daa7b7dc356d208b7c82f79b84b434dfa740227b71bb31fe24f1fe28de6f039",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2336,11 +2448,25 @@
       "name": "relTime",
       "kind": "function",
       "path": "components/admin/Overview.jsx",
-      "span": "L15-L22",
+      "span": "L19-L26",
       "signature": "relTime = (iso)",
       "exported": false,
       "origin": "ast",
-      "body_hash": "746574f383b1b5b0b6f4deab23c11619775b14b573a298cc30f501045157696c",
+      "body_hash": "ae9849a9aad10bc820756f0aa6603caadaeadf5e35e21d3b092605f16ee3051b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "components/admin/Overview.jsx#Rows",
+      "name": "Rows",
+      "kind": "function",
+      "path": "components/admin/Overview.jsx",
+      "span": "L233-L241",
+      "signature": "function Rows({ n })",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "d7355f56050be51dfb143edcc4c73706e9a5395dad4fce4daa3e1e300517910d",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2350,11 +2476,25 @@
       "name": "Stat",
       "kind": "function",
       "path": "components/admin/Overview.jsx",
-      "span": "L139-L154",
-      "signature": "function Stat({ label, value, href, small })",
+      "span": "L191-L216",
+      "signature": "function Stat({ icon: Icon, label, value, sub, href })",
       "exported": false,
       "origin": "ast",
-      "body_hash": "cb66695f80d1116618f168085aa1b7763d60a2912d1256f5545c51ab5b8774a3",
+      "body_hash": "acaac3a230bec7b62f37260fdbaf37da551c2e5fe2e88b5d977933a8357dc650",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "components/admin/Overview.jsx#today",
+      "name": "today",
+      "kind": "function",
+      "path": "components/admin/Overview.jsx",
+      "span": "L28-L28",
+      "signature": "today = ()",
+      "exported": false,
+      "origin": "ast",
+      "body_hash": "5de36c2a9b10c708a5118873eb57d4eae4756b6dcbe09f1cbc4b0ac0d5c6fbe8",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2364,12 +2504,12 @@
       "name": "SiteEditor.jsx",
       "kind": "file",
       "path": "components/admin/SiteEditor.jsx",
-      "span": "L1-L425",
+      "span": "L1-L433",
       "signature": null,
       "exported": true,
       "origin": "ast",
-      "body_hash": "c85c66a40b00c20a5514ff70f40aa9726cb935e1078c837048bf301bd6c8bd68",
-      "chars": 22695,
+      "body_hash": "71d53296c921d367e7b5ae52e7940e32511bfc8c30d58a732af7e391b2709310",
+      "chars": 22978,
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2379,7 +2519,7 @@
       "name": "SearchPreview",
       "kind": "function",
       "path": "components/admin/SiteEditor.jsx",
-      "span": "L415-L424",
+      "span": "L423-L432",
       "signature": "function SearchPreview({ title, url, description })",
       "exported": false,
       "origin": "ast",
@@ -2393,7 +2533,7 @@
       "name": "Section",
       "kind": "function",
       "path": "components/admin/SiteEditor.jsx",
-      "span": "L405-L413",
+      "span": "L413-L421",
       "signature": "function Section({ id, title, desc, children })",
       "exported": false,
       "origin": "ast",
@@ -2407,11 +2547,11 @@
       "name": "SiteEditor",
       "kind": "function",
       "path": "components/admin/SiteEditor.jsx",
-      "span": "L28-L403",
+      "span": "L28-L411",
       "signature": "function SiteEditor()",
       "exported": true,
       "origin": "ast",
-      "body_hash": "84da0a6f4ea23f2aa3eea2330803ab64f738b58de64db6f107cabd9ec9286e1b",
+      "body_hash": "357b4d82303c604382b1ce42bd10fc2dd07700dbad8af7f135ab80487e95ffac",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2421,12 +2561,12 @@
       "name": "Toast.jsx",
       "kind": "file",
       "path": "components/admin/Toast.jsx",
-      "span": "L1-L39",
+      "span": "L1-L51",
       "signature": null,
       "exported": true,
       "origin": "ast",
-      "body_hash": "e032d99722dba362d7fccada6008468df43f9f791fdeb2d5b5a1ba28ef4cca79",
-      "chars": 1487,
+      "body_hash": "fddd632f5aa0bd4e288bdd4831e68a5291a343bd2608148a70b272d3b35d1e51",
+      "chars": 2099,
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2436,11 +2576,11 @@
       "name": "ToastProvider",
       "kind": "function",
       "path": "components/admin/Toast.jsx",
-      "span": "L8-L38",
+      "span": "L9-L50",
       "signature": "function ToastProvider({ children })",
       "exported": true,
       "origin": "ast",
-      "body_hash": "48728fd4e28dc17aa280514edb596896008e28233487ad946603b85975f605d8",
+      "body_hash": "b58986d4f97a1837f9b0bd5256fd397520bc5d921e0e81b95006e7f9ee06e272",
       "summary_state": "pending",
       "summary": null,
       "crux": null
@@ -2450,7 +2590,7 @@
       "name": "useToast",
       "kind": "function",
       "path": "components/admin/Toast.jsx",
-      "span": "L6-L6",
+      "span": "L7-L7",
       "signature": "useToast = ()",
       "exported": true,
       "origin": "ast",
@@ -7555,7 +7695,19 @@
     },
     {
       "source": "components/admin/AdminShell.jsx",
+      "target": "components/admin/AdminShell.jsx#Brand",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/AdminShell.jsx",
       "target": "components/admin/AdminShell.jsx#Button",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/AdminShell.jsx",
+      "target": "components/admin/AdminShell.jsx#buttonCls",
       "relation": "contains",
       "confidence": "extracted"
     },
@@ -7567,7 +7719,19 @@
     },
     {
       "source": "components/admin/AdminShell.jsx",
+      "target": "components/admin/AdminShell.jsx#EmptyState",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/AdminShell.jsx",
       "target": "components/admin/AdminShell.jsx#PageHead",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/AdminShell.jsx",
+      "target": "components/admin/AdminShell.jsx#StatusBadge",
       "relation": "contains",
       "confidence": "extracted"
     },
@@ -7586,6 +7750,18 @@
     {
       "source": "components/admin/AdminShell.jsx",
       "target": "components/admin/Toast.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/AdminShell.jsx",
+      "target": "lucide-react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/AdminShell.jsx",
+      "target": "motion/react",
       "relation": "imports",
       "confidence": "extracted"
     },
@@ -7610,6 +7786,18 @@
     {
       "source": "components/admin/AdminShell.jsx#AdminShell",
       "target": "components/admin/AdminShell.jsx#AdminShell.active",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/AdminShell.jsx#AdminShell",
+      "target": "components/admin/AdminShell.jsx#Brand",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/AdminShell.jsx#AdminShell",
+      "target": "components/admin/AdminShell.jsx#StatusBadge",
       "relation": "calls",
       "confidence": "extracted"
     },
@@ -7641,6 +7829,18 @@
       "source": "components/admin/AdminShell.jsx#AdminShell",
       "target": "components/admin/AdminShell.jsx#AdminShell.logout",
       "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/AdminShell.jsx#AdminShell",
+      "target": "components/admin/AdminShell.jsx#AdminShell.onKey",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/AdminShell.jsx#Button",
+      "target": "components/admin/AdminShell.jsx#buttonCls",
+      "relation": "calls",
       "confidence": "extracted"
     },
     {
@@ -7711,6 +7911,12 @@
     },
     {
       "source": "components/admin/EntryEditor.jsx",
+      "target": "components/admin/EntryList.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/EntryEditor.jsx",
       "target": "components/admin/fields.jsx",
       "relation": "imports",
       "confidence": "extracted"
@@ -7735,6 +7941,12 @@
     },
     {
       "source": "components/admin/EntryEditor.jsx",
+      "target": "lucide-react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/EntryEditor.jsx",
       "target": "next/link",
       "relation": "imports",
       "confidence": "extracted"
@@ -7754,6 +7966,12 @@
     {
       "source": "components/admin/EntryEditor.jsx#EntryEditor",
       "target": "components/admin/AdminShell.jsx#Button",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/EntryEditor.jsx#EntryEditor",
+      "target": "components/admin/AdminShell.jsx#buttonCls",
       "relation": "calls",
       "confidence": "extracted"
     },
@@ -7790,6 +8008,12 @@
     {
       "source": "components/admin/EntryEditor.jsx#EntryEditor",
       "target": "components/admin/EntryEditor.jsx#slugify",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/EntryEditor.jsx#EntryEditor",
+      "target": "components/admin/EntryList.jsx#StatusPill",
       "relation": "calls",
       "confidence": "extracted"
     },
@@ -7909,6 +8133,12 @@
     },
     {
       "source": "components/admin/EntryList.jsx",
+      "target": "components/admin/EntryList.jsx#StatusPill",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/EntryList.jsx",
       "target": "components/admin/AdminShell.jsx",
       "relation": "imports",
       "confidence": "extracted"
@@ -7939,6 +8169,12 @@
     },
     {
       "source": "components/admin/EntryList.jsx",
+      "target": "lucide-react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/EntryList.jsx",
       "target": "next/link",
       "relation": "imports",
       "confidence": "extracted"
@@ -7952,6 +8188,18 @@
     {
       "source": "components/admin/EntryList.jsx#EntryList",
       "target": "components/admin/AdminShell.jsx#Button",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/EntryList.jsx#EntryList",
+      "target": "components/admin/AdminShell.jsx#buttonCls",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/EntryList.jsx#EntryList",
+      "target": "components/admin/AdminShell.jsx#EmptyState",
       "relation": "calls",
       "confidence": "extracted"
     },
@@ -7999,6 +8247,12 @@
     },
     {
       "source": "components/admin/EntryList.jsx#EntryList",
+      "target": "components/admin/EntryList.jsx#StatusPill",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/EntryList.jsx#EntryList",
       "target": "components/admin/Toast.jsx#useToast",
       "relation": "calls",
       "confidence": "extracted"
@@ -8012,6 +8266,12 @@
     {
       "source": "components/admin/EntryList.jsx#EntryList",
       "target": "components/admin/EntryList.jsx#EntryList.move",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/EntryList.jsx#EntryList",
+      "target": "components/admin/EntryList.jsx#EntryList.onKey",
       "relation": "contains",
       "confidence": "extracted"
     },
@@ -8437,6 +8697,12 @@
     },
     {
       "source": "components/admin/LoginForm.jsx",
+      "target": "lucide-react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/LoginForm.jsx",
       "target": "motion/react",
       "relation": "imports",
       "confidence": "extracted"
@@ -8545,6 +8811,12 @@
     },
     {
       "source": "components/admin/MediaLibrary.jsx",
+      "target": "components/admin/MediaLibrary.jsx#IconBtn",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/MediaLibrary.jsx",
       "target": "components/admin/MediaLibrary.jsx#MediaLibrary",
       "relation": "contains",
       "confidence": "extracted"
@@ -8569,6 +8841,12 @@
     },
     {
       "source": "components/admin/MediaLibrary.jsx",
+      "target": "lucide-react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/MediaLibrary.jsx",
       "target": "react",
       "relation": "imports",
       "confidence": "extracted"
@@ -8581,6 +8859,12 @@
     },
     {
       "source": "components/admin/MediaLibrary.jsx#MediaLibrary",
+      "target": "components/admin/AdminShell.jsx#EmptyState",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/MediaLibrary.jsx#MediaLibrary",
       "target": "components/admin/AdminShell.jsx#PageHead",
       "relation": "calls",
       "confidence": "extracted"
@@ -8588,6 +8872,12 @@
     {
       "source": "components/admin/MediaLibrary.jsx#MediaLibrary",
       "target": "components/admin/api.js#previewSrc",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/MediaLibrary.jsx#MediaLibrary",
+      "target": "components/admin/MediaLibrary.jsx#IconBtn",
       "relation": "calls",
       "confidence": "extracted"
     },
@@ -8695,7 +8985,19 @@
     },
     {
       "source": "components/admin/Overview.jsx",
+      "target": "components/admin/Overview.jsx#Rows",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/Overview.jsx",
       "target": "components/admin/Overview.jsx#Stat",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/Overview.jsx",
+      "target": "components/admin/Overview.jsx#today",
       "relation": "contains",
       "confidence": "extracted"
     },
@@ -8713,6 +9015,12 @@
     },
     {
       "source": "components/admin/Overview.jsx",
+      "target": "lucide-react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/Overview.jsx",
       "target": "next/link",
       "relation": "imports",
       "confidence": "extracted"
@@ -8721,6 +9029,12 @@
       "source": "components/admin/Overview.jsx",
       "target": "react",
       "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/Overview.jsx#Overview",
+      "target": "components/admin/AdminShell.jsx#Card",
+      "relation": "calls",
       "confidence": "extracted"
     },
     {
@@ -8761,7 +9075,19 @@
     },
     {
       "source": "components/admin/Overview.jsx#Overview",
+      "target": "components/admin/Overview.jsx#Rows",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/Overview.jsx#Overview",
       "target": "components/admin/Overview.jsx#Stat",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/Overview.jsx#Overview",
+      "target": "components/admin/Overview.jsx#today",
       "relation": "calls",
       "confidence": "extracted"
     },
@@ -8925,6 +9251,12 @@
       "source": "components/admin/Toast.jsx",
       "target": "components/admin/Toast.jsx#useToast",
       "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "components/admin/Toast.jsx",
+      "target": "lucide-react",
+      "relation": "imports",
       "confidence": "extracted"
     },
     {

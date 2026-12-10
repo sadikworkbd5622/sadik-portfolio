@@ -1,4 +1,4 @@
 # components/admin/LoginForm.jsx
 
-- LoginForm · function · L5-L153 — function LoginForm()
-- submit · function · L23-L48 — submit = async (e)
+- LoginForm · function · L6-L171 — function LoginForm()
+- submit · function · L24-L49 — submit = async (e)

@@ -4,7 +4,7 @@ import { previewSrc, upload } from './api';
 import { useToast } from './Toast';
 
 export const inputCls =
-  'w-full rounded-md border border-line bg-bg px-3 py-2 text-sm text-fg placeholder:text-muted/70 transition-colors focus:border-fg focus:outline-none';
+  'w-full rounded-lg border border-line bg-bg px-3 py-2 text-sm text-fg placeholder:text-muted/70 transition-[border-color,box-shadow] hover:border-fg/25 focus:border-fg/40 focus:outline-none focus:ring-4 focus:ring-accent/10';
 
 export function Field({ label, hint, children, className = '' }) {
   return (

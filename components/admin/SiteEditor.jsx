@@ -49,8 +49,8 @@ export default function SiteEditor() {
     return () => obs.disconnect();
   }, [loaded]);
 
-  if (error) return <p className="mx-auto max-w-5xl px-5 py-10 text-accent md:px-8">{error}</p>;
-  if (!site) return <p className="mx-auto max-w-5xl px-5 py-10 text-sm text-muted md:px-8">Loading…</p>;
+  if (error) return <p className="mx-auto max-w-6xl px-5 py-10 text-accent md:px-8">{error}</p>;
+  if (!site) return <p className="mx-auto max-w-6xl px-5 py-10 text-sm text-muted md:px-8">Loading…</p>;
 
   const { profile = {}, hero = {}, about = {}, contact = {}, seo = {}, showcase, blog, work, footer, cv } = site;
 
@@ -58,21 +58,29 @@ export default function SiteEditor() {
     <>
       <PageHead
         title="Site content"
-        desc={dirty ? 'You have unsaved changes.' : 'Everything outside projects and posts.'}
+        desc={
+          dirty ? (
+            <span className="inline-flex items-center gap-1.5 text-gold">
+              <span className="h-1.5 w-1.5 rounded-full bg-gold" /> You have unsaved changes.
+            </span>
+          ) : (
+            'Everything outside projects and posts.'
+          )
+        }
         actions={
           <Button onClick={save} disabled={saving || !dirty}>
             {saving ? 'Saving…' : dirty ? 'Save changes' : 'Saved'}
           </Button>
         }
       />
-      <div className="mx-auto grid max-w-5xl gap-8 px-5 py-8 md:px-8 lg:grid-cols-[160px_1fr]">
+      <div className="mx-auto grid max-w-6xl gap-8 px-5 py-8 md:px-8 lg:grid-cols-[160px_1fr]">
         <nav className="hidden lg:block" aria-label="Sections">
-          <ul className="sticky top-28 space-y-0.5 text-sm">
+          <ul className="sticky top-32 space-y-0.5 border-l border-line text-sm">
             {SECTIONS.map((s) => (
               <li key={s.id}>
                 <a
                   href={`#${s.id}`}
-                  className={`block rounded-md px-3 py-1.5 transition-colors ${active === s.id ? 'bg-raised text-fg' : 'text-muted hover:text-fg'}`}
+                  className={`-ml-px block border-l-2 px-3 py-1.5 transition-colors ${active === s.id ? 'border-accent font-medium text-fg' : 'border-transparent text-muted hover:text-fg'}`}
                 >
                   {s.label}
                 </a>

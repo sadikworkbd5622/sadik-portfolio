@@ -15,8 +15,8 @@ export default function LayoutEditor() {
   const [drag, setDrag] = useState(null);
   const [over, setOver] = useState(null);
 
-  if (error) return <p className="mx-auto max-w-5xl px-5 py-10 text-accent md:px-8">{error}</p>;
-  if (!site) return <p className="mx-auto max-w-5xl px-5 py-10 text-sm text-muted md:px-8">Loading…</p>;
+  if (error) return <p className="mx-auto max-w-6xl px-5 py-10 text-accent md:px-8">{error}</p>;
+  if (!site) return <p className="mx-auto max-w-6xl px-5 py-10 text-sm text-muted md:px-8">Loading…</p>;
 
   const list = site.layout;
   const set = (next) => patch('layout', next);
@@ -56,7 +56,7 @@ export default function LayoutEditor() {
           </>
         }
       />
-      <div className="mx-auto max-w-5xl px-5 py-8 md:px-8">
+      <div className="mx-auto max-w-6xl px-5 py-8 md:px-8">
         <p className="mb-4 text-sm text-muted">Drag a section by its handle, or use the arrows. Hidden sections keep their content, and menu links to them disappear.</p>
         <ol className="space-y-2">
           {list.map((s, i) => {

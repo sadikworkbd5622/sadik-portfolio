@@ -8,5 +8,6 @@
   "host": "claude-code",
   "lastBillingUuid": "c9c55873-b9e6-45d8-91f4-6733ea85a28d",
   "inputCostMicros": 7236730,
-  "inputTokensBilled": 10493721
+  "inputTokensBilled": 10493721,
+  "summarized": true
 }
